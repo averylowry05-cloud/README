@@ -7,6 +7,10 @@
 
 - 💬 Ask me about **AI systems, analytical methods, critical analysis**
 
+- Skills: PowerBI, Excel, Python
+
+- LinkedIn: https://www.linkedin.com/in/averylowry/ 
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
